@@ -11,6 +11,7 @@ pwa(
   output = NULL,
   icon = NULL,
   color = "#000000",
+  background_color = "#FFFFFF",
   offline_template = NULL,
   offline_message = "Looks like you are offline :/"
 )
@@ -29,6 +30,8 @@ Recommended size is 512x512px. If left NULL a default icon is provided.}
 
 \item{color}{Color of the app. Used to color the browser
 elements when the pwa is installed.}
+
+\item{background_color}{Color of the loading screen.}
 
 \item{offline_template}{Path to the offline template you want to use, relative
 to the project root folder. If left NULL the default template is used.}

@@ -96,12 +96,12 @@ createOfflinePage <- function(title, template, offline_message) {
 #' @param color An argument that can be used in the
 #'    offline template to show a custom message.
 #' @importFrom readr read_file
-createManifest <- function(title, start_url, color) {
+createManifest <- function(title, start_url, color, background_color) {
   manifest_arguments <- list(
     name = title,
     short_name = title,
     start_url = start_url,
-    background_color = color,
+    background_color = background_color,
     theme_color = color,
     description = title,
     icon = "icon.png"

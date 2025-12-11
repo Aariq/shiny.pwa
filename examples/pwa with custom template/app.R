@@ -9,7 +9,8 @@ ui <- bootstrapPage(
     icon = "assets/icon.png",
     # output = "www",
     offline_template = "offline.html",
-    color = "#654321"
+    color = "#654321",
+    background_color = "#FFF"
   ),
 
   selectInput(inputId = "n_breaks",

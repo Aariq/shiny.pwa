@@ -12,7 +12,8 @@ generateFiles(
   offline_template,
   offline_message,
   icon,
-  color
+  color,
+  background_color
 )
 }
 \arguments{
@@ -33,6 +34,8 @@ this folder must exist and is usually the www folder of your shiny project.}
 \item{icon}{Icon Path to be used for the app. Size should be 512x512px. If left NULL a default icon is provided.}
 
 \item{color}{Color of the app. Used to color the browser elements when the pwa is installed.}
+
+\item{background_color}{Used for the background color of the loading screen.}
 }
 \value{
 A UI definition that can be passed to the [shinyUI] function.

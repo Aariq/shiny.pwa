@@ -4,7 +4,7 @@
 \alias{createManifest}
 \title{Creates the manifest file.}
 \usage{
-createManifest(title, start_url, color)
+createManifest(title, start_url, color, background_color)
 }
 \arguments{
 \item{title}{title of the page when the PWA is running in offline mode.}

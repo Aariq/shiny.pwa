@@ -44,13 +44,14 @@ loadDependencies <- function(title, icon, color, location) {
 #' @param offline_message When using the default offline page template, message to be displayed.
 #' @param icon Icon Path to be used for the app. Size should be 512x512px. If left NULL a default icon is provided.
 #' @param color Color of the app. Used to color the browser elements when the pwa is installed.
+#' @param background_color Used for the background color of the loading screen.
 #'
 #' @return A UI definition that can be passed to the [shinyUI] function.
-generateFiles <- function(title, domain, location, output, offline_template, offline_message, icon, color) {
+generateFiles <- function(title, domain, location, output, offline_template, offline_message, icon, color, background_color) {
   createDirectories()
   createIcon(icon)
   createOfflinePage(title, offline_template, offline_message)
-  createManifest(title, paste0(domain, location), color)
+  createManifest(title, paste0(domain, location), color, background_color)
 
   if (!is.null(output)) {
     createServiceWorker(output)

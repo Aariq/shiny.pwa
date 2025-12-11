@@ -10,6 +10,7 @@
 #'    Recommended size is 512x512px. If left NULL a default icon is provided.
 #' @param color Color of the app. Used to color the browser
 #'    elements when the pwa is installed.
+#' @param background_color Color of the loading screen.
 #' @param offline_template Path to the offline template you want to use, relative
 #'    to the project root folder. If left NULL the default template is used.
 #' @param offline_message When using the default offline page template
@@ -40,6 +41,7 @@ pwa <- function(domain,
                 output = NULL,
                 icon = NULL,
                 color = "#000000",
+                background_color = "#FFFFFF",
                 offline_template = NULL,
                 offline_message = "Looks like you are offline :/") {
 
@@ -60,7 +62,7 @@ pwa <- function(domain,
   domain   <- validateDomain(domain(domain))
   icon     <- validateIcon(icon)
 
-  generateFiles(title, domain, location, output, offline_template, offline_message, icon, color)
+  generateFiles(title, domain, location, output, offline_template, offline_message, icon, color, background_color)
 
   shiny::addResourcePath("pwa", paste0(tempdir(), "/www/pwa"))
 
